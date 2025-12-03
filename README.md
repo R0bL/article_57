@@ -1,4 +1,16 @@
-# EMA Data Access Guide: APIs, Downloads, and Access Methods
+# Regulatory & Clinical Trials Data Access Guide
+
+## Overview
+
+This repository contains comprehensive guides for accessing regulatory and clinical trial data from various sources worldwide.
+
+**Available Guides:**
+- **[EMA (European Medicines Agency) Data Access](#ema-data-access-guide)** - This document (APIs, downloads, and access methods for EU regulatory data)
+- **[China Clinical Trials Data Access](./China_Clinical_Trials_Data_Access.md)** - Comprehensive guide for accessing Chinese clinical trial registries (chinadrugtrials.org.cn and ChiCTR)
+
+---
+
+# EMA Data Access Guide
 
 ## Table of Contents
 1. [EMA Central Databases](#ema-central-databases)
