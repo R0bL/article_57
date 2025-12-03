@@ -7,6 +7,7 @@ This repository contains comprehensive guides for accessing regulatory and clini
 **Available Guides:**
 - **[EMA (European Medicines Agency) Data Access](#ema-data-access-guide)** - This document (APIs, downloads, and access methods for EU regulatory data)
 - **[China Clinical Trials Data Access](./China_Clinical_Trials_Data_Access.md)** - Comprehensive guide for accessing Chinese clinical trial registries (chinadrugtrials.org.cn and ChiCTR)
+- **[NMPA Drug Registration Data Access](./NMPA_Drug_Registration_Data_Access.md)** - Complete guide for accessing NMPA (China) approved drugs database, including web scraping techniques and commercial alternatives
 
 ---
 
